@@ -1,0 +1,5 @@
+allowBuilds:
+  esbuild: true
+overrides:
+  '@types/react': 19.3.0
+  '@types/react-dom': 19.3.0

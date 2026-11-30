@@ -55,7 +55,7 @@ jobs:
         if: ${{ steps.detect-package-manager.outputs.manager == 'pnpm' }}
         uses: pnpm/action-setup@v6
         with:
-          version: 10
+          version: 12.23.0
 
       - name: Setup Node
         uses: actions/setup-node@v4
